@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="Conheça a trajetória, as competências e os projetos de Benedito Magalhães em suporte técnico, infraestrutura de TI e cibersegurança.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Benedito Magalhães | Portfólio">
+  <meta property="og:description" content="Suporte técnico, infraestrutura de TI e cibersegurança. Conheça minha trajetória e meus projetos.">
+  <title>Benedito Magalhães | Portfólio</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    let theme;
+    try {
+      theme = localStorage.getItem("benedito-portfolio-theme");
+    } catch {
+      // Use the system preference when storage is blocked.
+    }
+    const dark = theme === "dark" || (theme !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    document.querySelector('meta[name="theme-color"]').content = dark ? "#0f1525" : "#f5f7fc";
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#conteudo" data-en="Skip to content">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Benedito Magalhães">
+        <span class="brand-mark" aria-hidden="true">B<span>.</span></span>
+        <span>Benedito <span class="brand-last">Magalhães</span></span>
+      </a>
+      <nav class="navigation" aria-label="Navegação principal" data-aria-en="Main navigation">
+        <a href="#sobre" data-en="About">Sobre</a>
+        <a href="#projetos" data-en="Projects">Projetos</a>
+        <a href="#experiencia" data-en="Experience">Experiência</a>
+        <a href="#formacao" data-en="Education">Formação</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Tema escuro" data-aria-en="Dark mode" aria-pressed="false" hidden>
+          <span aria-hidden="true"></span>
+        </button>
+        <div class="languages" role="group" aria-label="Idioma" data-aria-en="Language" hidden>
+          <button type="button" data-language="pt" lang="pt-BR" aria-label="Português" aria-pressed="true">PT</button>
+          <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <a class="button button-small" href="#contato" data-en="Contact">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="shell hero" id="sobre" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span class="signal" aria-hidden="true"></span> <span data-en="IT operations">Operações de TI</span></p>
+        <h1 id="intro-title">Benedito<br><span>Magalhães<span class="title-period">.</span></span></h1>
+        <p class="role" data-en="Level 2 IT Support · IT Infrastructure">Suporte N2 · Infraestrutura de TI</p>
+        <p class="hero-description" data-en="I have worked in IT support since 2022. My experience includes diagnosing incidents in GLPI, managing access in Active Directory, and supporting networks and ERP systems. I hold a postgraduate qualification in Cybersecurity.">Trabalho com suporte de TI desde 2022. Minha experiência inclui diagnóstico de incidentes no GLPI, gestão de acessos no Active Directory e suporte a redes e sistemas ERP. Tenho pós-graduação concluída em Cibersegurança.</p>
+        <div class="hero-actions">
+          <a class="button" href="#experiencia" data-en="View experience">Ver experiência</a>
+          <a class="button button-outline" href="https://www.linkedin.com/in/benedito-magalh%C3%A3es-1a700821b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="portrait-grid" aria-hidden="true"></div>
+        <div class="portrait-orbit" aria-hidden="true"></div>
+        <div class="portrait-frame"><img src="benedito.jpg" alt="Retrato de Benedito Magalhães" data-alt-en="Portrait of Benedito Magalhães" width="460" height="460" fetchpriority="high"></div>
+        <span class="portrait-cross cross-top" aria-hidden="true"></span>
+        <span class="portrait-cross cross-bottom" aria-hidden="true"></span>
+        <figcaption><span class="location-mark" aria-hidden="true"></span> Campo Grande, MS <span class="location-divider" aria-hidden="true"></span> <span data-en="Brazil">Brasil</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="skills-band" id="habilidades" aria-labelledby="skills-title">
+      <div class="shell">
+        <h2 id="skills-title" class="eyebrow" data-en="Technical skills">Competências técnicas</h2>
+        <div class="skills-grid">
+          <div>
+            <h3 data-en="Support & infrastructure">Suporte e infraestrutura</h3>
+            <p>Active Directory · GLPI / ITSM · Windows · Linux · ITIL 4 · TCP/IP · DNS · DHCP</p>
+          </div>
+          <div>
+            <h3 data-en="Cybersecurity">Cibersegurança</h3>
+            <p data-en="Access management · Hardening · Vulnerability analysis · Network security · OWASP · LGPD">Gestão de acessos · Hardening · Análise de vulnerabilidades · Segurança de redes · OWASP · LGPD</p>
+          </div>
+          <div>
+            <h3 data-en="Software development">Desenvolvimento</h3>
+            <p>TypeScript · React · Node.js · Laravel · Python · PostgreSQL · MySQL</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section expertise" aria-labelledby="expertise-title">
+      <div class="section-head">
+        <h2 id="expertise-title" data-en="Hands-on experience">Experiência na prática</h2>
+      </div>
+      <div class="expertise-grid">
+        <article>
+          <h3 data-en="Incident triage and resolution">Triagem e resolução de incidentes</h3>
+          <p data-en="Triaged, diagnosed, resolved and escalated GLPI tickets. Used application logs to investigate ERP issues.">Triagem, diagnóstico, resolução e escalonamento de chamados no GLPI. Análise de logs para investigar falhas em sistemas ERP.</p>
+        </article>
+        <article>
+          <h3 data-en="Access and IT assets">Acessos e ativos de TI</h3>
+          <p data-en="Managed users, passwords and permissions in Active Directory. Maintained computers and tracked IT assets.">Gestão de usuários, senhas e permissões no Active Directory. Manutenção de computadores e controle de ativos de TI.</p>
+        </article>
+        <article>
+          <h3 data-en="Connectivity and recovery">Conectividade e recuperação</h3>
+          <p data-en="Troubleshot client–server connectivity, configured local and cloud backups, and restored data.">Diagnóstico de falhas na comunicação cliente-servidor, configuração de backups locais e em nuvem e restauração de dados.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell section" id="projetos" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title" data-en="Selected projects">Projetos selecionados</h2>
+        <a class="text-link" href="https://github.com/BeneditoDev1" target="_blank" rel="noopener noreferrer" data-en="GitHub profile">Perfil no GitHub</a>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-art art-erp" aria-hidden="true">
+            <div class="mock-erp"><i></i><div><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+          </div>
+          <div class="project-copy">
+            <p class="project-type" data-en="Enterprise software">Software corporativo</p>
+            <h3>MillionTech ERP</h3>
+            <p data-en="In ERP level 2 support, I used logs to investigate issues and implemented product improvements such as exporting company data to Excel.">No suporte N2 do ERP, investiguei falhas por logs e também implementei melhorias no produto, como a exportação de dados de empresas para Excel.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li></ul>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-sgac" aria-hidden="true">
+            <div class="mock-stack"><span></span><span></span><span><i></i><i></i><i></i></span></div>
+          </div>
+          <div class="project-copy">
+            <p class="project-type" data-en="Academic project">Projeto acadêmico</p>
+            <h3>SGAC</h3>
+            <p data-en="A web application for managing complementary academic activities, built with Laravel and PostgreSQL as my final project.">Sistema web para gerenciar atividades complementares, desenvolvido com Laravel e PostgreSQL como trabalho de conclusão de curso.</p>
+            <ul class="tags"><li>PHP</li><li>Laravel</li><li>PostgreSQL</li></ul>
+            <a class="text-link project-link" href="https://github.com/BeneditoDev1/SGAC-TCC" target="_blank" rel="noopener noreferrer" data-en="View repository">Ver repositório</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-web" aria-hidden="true">
+            <div class="mock-browser"><div><i></i><i></i><i></i></div><span></span><span></span><span></span></div>
+          </div>
+          <div class="project-copy">
+            <p class="project-type" data-en="Personal project">Projeto pessoal</p>
+            <h3 data-en="Professional portfolio">Portfólio profissional</h3>
+            <p data-en="A bilingual website introducing my experience, education, and technical skills, published on GitHub Pages.">Site bilíngue que reúne minha experiência, formação e competências técnicas, publicado no GitHub Pages.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li></ul>
+            <a class="text-link project-link" href="https://beneditodev1.github.io/pagina-portifolio/" target="_blank" rel="noopener noreferrer" data-en="View original portfolio">Ver portfólio original</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="career">
+      <div class="shell career-grid">
+        <section id="experiencia" aria-labelledby="experience-title">
+          <h2 id="experience-title" data-en="Experience">Experiência</h2>
+          <ol class="timeline">
+            <li>
+              <p class="date" data-en="Jun 2026 – Nov 2026">Jun 2026 – Nov 2026</p>
+              <h3 data-en="Level 2 Technical Support Analyst">Analista de Suporte Técnico N2</h3>
+              <p class="organization">InterOp</p>
+              <p data-en="I diagnose and handle GLPI tickets, manage users and permissions in Active Directory, and maintain IT assets and equipment following ITIL 4 practices.">Diagnóstico e resolução de chamados no GLPI, gestão de usuários e permissões no Active Directory e manutenção de equipamentos e ativos de TI com práticas de ITIL 4.</p>
+            </li>
+            <li>
+              <p class="date" data-en="Sep 2025 – Jun 2026">Set 2025 – Jun 2026</p>
+              <h3 data-en="Junior IT Support and Systems Technician">Técnico em Suporte e Sistemas Jr</h3>
+              <p class="organization">Novooeste Sistemas</p>
+              <p data-en="First-line support, remote troubleshooting, and configuration of systems, databases, reports, and digital certificates.">Atendimento de primeiro nível, suporte remoto e configuração de sistemas, bancos de dados, relatórios e certificados digitais.</p>
+            </li>
+            <li>
+              <p class="date" data-en="Sep 2024 – Apr 2025">Set 2024 – Abr 2025</p>
+              <h3 data-en="ERP Support and Systems Analyst">Analista de Suporte e Sistemas ERP</h3>
+              <p class="organization">Milliontech Sistemas</p>
+              <p data-en="ERP development and support, with feature implementation, testing, and bug fixes.">Desenvolvimento e suporte ao ERP, com implementação de funcionalidades, testes e correção de bugs.</p>
+            </li>
+            <li>
+              <p class="date" data-en="Jan 2023 – Sep 2025">Jan 2023 – Set 2025</p>
+              <h3 data-en="IT Support and Systems Technician">Técnico em Suporte e Sistemas</h3>
+              <p class="organization">Inovvati Tecnologia</p>
+              <p data-en="Multichannel technical support, ITSM ticket tracking, and guidance on operational procedures.">Atendimento técnico multicanal, acompanhamento de chamados em ITSM e orientação sobre procedimentos operacionais.</p>
+            </li>
+            <li>
+              <p class="date" data-en="Sep 2022 – Jan 2023">Set 2022 – Jan 2023</p>
+              <h3 data-en="Technical Support Intern">Estágio em Suporte Técnico</h3>
+              <p class="organization">Macal Soluções em Agro</p>
+              <p data-en="User support, computer maintenance, infrastructure setup, and intranet development with Joomla 4.">Suporte a usuários, manutenção de computadores, montagem de infraestrutura e desenvolvimento de intranet com Joomla 4.</p>
+            </li>
+          </ol>
+        </section>
+        <section id="formacao" aria-labelledby="education-title">
+          <h2 id="education-title" data-en="Education">Formação</h2>
+          <div class="education-list">
+            <article>
+              <p class="date" data-en="Nov 2025 – Jun 2026">Nov 2025 – Jun 2026</p>
+              <h3 data-en="Postgraduate studies in Cybersecurity">Pós-graduação em Cibersegurança</h3>
+              <p class="organization">Faculdade Metropolitana</p>
+              <p data-en="Network security, hardening, incident management, cloud security, and compliance.">Segurança de redes, hardening, gestão de incidentes, segurança em nuvem e conformidade.</p>
+            </article>
+            <article>
+              <p class="date" data-en="Aug 2021 – Feb 2025">Ago 2021 – Fev 2025</p>
+              <h3 data-en="Degree in Internet Systems Technology">Tecnologia em Sistemas para Internet</h3>
+              <p class="organization">Instituto Federal de Mato Grosso do Sul</p>
+              <p data-en="Web development, databases, networks, infrastructure, and software engineering.">Desenvolvimento web, bancos de dados, redes, infraestrutura e engenharia de software.</p>
+            </article>
+          </div>
+          <div class="career-focus">
+            <h3 data-en="Career interests">Interesses profissionais</h3>
+            <p data-en="I am interested in level 2 support, infrastructure and IT operations roles, as well as entry-level SOC analyst opportunities. English proficiency: upper intermediate (B2).">Tenho interesse em vagas de suporte N2, infraestrutura e operações de TI, além de oportunidades de entrada em SOC N1. Inglês intermediário avançado (B2).</p>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="shell contact-wrap" id="contato" aria-labelledby="contact-title">
+      <div class="contact">
+        <div class="contact-copy">
+          <h2 id="contact-title" data-en="Let’s talk.">Vamos conversar.</h2>
+          <p data-en="Get in touch to discuss open roles, interviews, or IT support and infrastructure projects.">Entre em contato para conversar sobre vagas, entrevistas ou projetos de suporte e infraestrutura.</p>
+          <a class="contact-mail" href="mailto:bencaceres1799@gmail.com" target="_blank" rel="noopener noreferrer">bencaceres1799@gmail.com</a>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-light" href="https://wa.me/5567999965692" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="button button-ghost" href="https://www.linkedin.com/in/benedito-magalh%C3%A3es-1a700821b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="button button-ghost" href="https://github.com/BeneditoDev1" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span>© Benedito Magalhães</span>
+    <a href="#top" data-en="Back to top">Voltar ao topo</a>
+  </footer>
+</body>
+</html>
